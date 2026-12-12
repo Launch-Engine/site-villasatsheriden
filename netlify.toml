@@ -1,7 +1,9 @@
 [build]
-  publish = "."
+  # Only website files, copied by scripts/build.mjs. Never ".", which puts the
+  # whole repo on the website.
+  publish = "dist"
   # Rewrites sitemap.xml with real per-page dates from git (see README.md).
-  command = "node scripts/sitemap.mjs --netlify"
+  command = "node scripts/sitemap.mjs --netlify && node --test tests/build.test.mjs && node scripts/build.mjs"
 
 [functions]
   directory = "netlify/functions"
