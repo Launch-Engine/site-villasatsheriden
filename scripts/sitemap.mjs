@@ -31,7 +31,7 @@ export const SITE = 'https://villasatsheriden.com'
 // carry <meta name="robots" content="noindex">, not because of this list.)
 export const EXCLUDED = {}
 
-const SKIP_DIRS = new Set(['.git', '.github', '.claude', '.netlify', 'node_modules', 'netlify', 'scripts'])
+const SKIP_DIRS = new Set(['.git', '.github', '.claude', '.netlify', 'node_modules', 'netlify', 'scripts', 'tests', 'dist'])
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 
 function htmlFiles(dir = ROOT) {

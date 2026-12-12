@@ -6,3 +6,6 @@ on: [pull_request]
 jobs:
   check:
     uses: Launch-Engine/site-monitor/.github/workflows/site-check.yml@main
+    with:
+      build: node --test tests/build.test.mjs && node scripts/build.mjs
+      serve: npx -y serve -l 4173 dist

@@ -52,3 +52,7 @@ How it works:
 ## Follow-up
 
 - [ ] Add LaunchEngine's `<meta name="google-site-verification">` tag to the `<head>` of `index.html` (token not issued yet; no shared head template on this site).
+
+## What gets published
+
+Netlify publishes `dist/`, which `scripts/build.mjs` fills with website files only. The public and internal lists are at the top of that file. A new kind of file has to be added there, or the build fails and names it (`tests/build.test.mjs`).
